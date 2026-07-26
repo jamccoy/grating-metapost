@@ -7,22 +7,27 @@ package.
 
 | ![diffraction arc geometry](README-assets/diffraction_arc.png) | ![grating fabrication steps](README-assets/master_fab.png) |
 |:---:|:---:|
-| `gratings/diffraction_arc.mp` | `gratings/master_fab.mp` |
+| `geometry/diffraction_arc.mp` | `fabrication/master_fab.mp` |
 
 ## Layout
 
+Figures are grouped by what they show, not by which paper they came from:
+
 | Folder | Contents |
 |---|---|
-| `gratings/` | The main set — diffraction geometry, grating fabrication process diagrams, and efficiency curves. Most actively maintained; `diffraction_arc.mp` alone has 66 sub-figures and is still being iterated on. |
-| `uv_echelle/` | UV echelle spectrograph figure (`UV.mp`) + its LaTeX driver. |
-| `grating_angle_geometry/` | Incidence/diffraction/pitch/yaw angle geometry for conical diffraction (`yaw.mp`), a precursor to `diffraction_arc.mp`. |
-| `grayscale_ebl_grooves/` | Groove-shape and blaze-angle planning for a grayscale e-beam-lithography process (`taste.mp`), the oldest figure here (2016). |
+| `geometry/` | Static/projection diagrams of grating and diffraction geometry — incidence & diffraction angles, path lengths, cones of diffraction, groove cross-sections. Includes `diffraction_arc.mp` (66 sub-figures, still actively developed), `yaw.mp`, and `taste.mp`. |
+| `fabrication/` | Multi-step fabrication process diagrams — e-beam lithography dose steps, thermal reflow, resist profiles (`master_fab.mp`, `taste_fab.mp`, `reflow_fab.mp`). |
+| `efficiency/` | Grating diffraction efficiency curves (`efficiency.mp`). |
+| `reflection_gratings_paper/` | The "Reflection gratings" paper draft (`gratings.tex`) and its bibliography — pulls figures from `geometry/`, `fabrication/`, and `efficiency/` via `\graphicspath`. |
+| `uv_echelle/` | UV echelle spectrograph figure (`UV.mp`) + its own paper draft. |
 | `archive/superseded/` | Earlier revisions of figures that were later redone — kept for reference, not maintained. |
 | `archive/scratch/` | Tutorial/test/experimental `.mp` files and a couple of accidental saves — not real figures, kept in case anything in them is useful later. |
 
-Each figure folder pairs its `.mp` source with a driver `.tex` file (which
-`\includegraphics`'s the compiled output into a document) and a small
-`.bat`/`.sh` build script.
+Most `.mp` files pair with their own driver `.tex` file (which
+`\includegraphics`'s the compiled output into a small document) and a
+`.bat`/`.sh` build script, living in the same folder. The exception is
+`reflection_gratings_paper/gratings.tex`, which draws on figures split
+across `geometry/`, `fabrication/`, and `efficiency/`.
 
 ## Building
 
@@ -34,10 +39,11 @@ mpost yourfigure.mp
 ```
 
 This produces one `.mps` (EPS) file per `beginfig(...)...endfig` block, named
-`yourfigure1.mps`, `yourfigure2.mps`, etc. Compiled output isn't tracked in
-this repo (see `.gitignore`) — regenerate it as needed. The driver `.tex`
-files can then be compiled with `pdflatex`/`latex` to see the figures in
-context.
+`yourfigure1.mps`, `yourfigure2.mps`, etc., in that same folder. Compiled
+output isn't tracked in this repo (see `.gitignore`) — regenerate it as
+needed. Driver `.tex` files can then be compiled with `pdflatex`/`latex` to
+see the figures in context; `reflection_gratings_paper/grat.sh` (or
+`grat.bat`) builds every figure it needs and the paper itself in one go.
 
 ## License
 
