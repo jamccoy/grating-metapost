@@ -1,0 +1,88 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[margin=1in]{geometry}
+\title{Some grating geometry}
+\author{Jake McCoy}
+\begin{document}
+\maketitle
+
+Let's talk about the various angles involved in conical grating geometry. In the generalized grating equation
+\begin{equation}
+\sin \alpha + \sin \beta = \frac{n \lambda}{d \sin \gamma} \label{eq:general_grating}
+\end{equation}
+$\alpha$ is the angle of incidence, $\beta$ is the diffracted angle for light with wavelength $\lambda$ and diffraction order $n$. Further, $\gamma$ is the graze angle which defines the half-angle opening for the cone of diffraction and $d$ is the regular spacing between the grating grooves. It can be shown that diffraction efficiency is maximized when the grating is used in Littrow configuaration (i.e. when $\alpha = \beta = \delta$, where $\delta$ is the blaze angle of the grating grooves). Imposing this condition on equation~\ref{eq:general_grating}, the blaze wavelength $\lambda_b$ with blaze order $n_b$ can be written as
+\begin{equation}
+n_b \lambda_b = 2 d \sin \delta \sin \gamma \label{eq:blaze}
+\end{equation}
+
+For a true in-plane mount, $\gamma = 90^{\circ}$ and equation~\ref{eq:general_grating} reduces to the (perhaps more familiar) form
+\begin{equation}
+\sin \alpha + \sin \beta = n \lambda \label{eq:special_grating}
+\end{equation}
+where diffracted orders all lie in the same plane. However, in general gratings are used in some conical mount where $\gamma < 90^{\circ}$. For example, an echelle grating might utilize $\gamma \approx 85^{\circ}$ so that the diffracted angle $\beta$ for the blaze wavelength/order is slightly displaced from the incidence angle $\alpha$ in Littrow configuration. Further, gratings can be used in the extreme off-plane mount where $\gamma$ is just a few degrees. This is advantageous especially for soft X-ray spectroscopy where gratings are used at grazing incidence angles and stacked into modular arrays.
+
+In practice, grating geometry might be set by adjusting the principal axes \emph{pitch}, \emph{yaw} and \emph{roll}. In particular, assuming zero roll, pitch and yaw can be used to place a grating in Littrow configuration for a beamline test campaign. This is illustrated in figure~\ref{fig:3D_angles}, where $i$ is the pitch angle\footnote{Note: The word `pitch' is also used as a synonym for groove spacing $d$, which presumably could lead to confusion.}, $\varphi$ is the yaw angle\footnote{Note: the zero-point of yaw is arbritrary. Here, it is measured realtive to the groove direction. In this case, $\varphi = 0^{\circ}$, $\pm 180^{\circ}$, etc. corresponds to an exact off-plane mount and $\varphi \pm 90^{\circ}$, etc. corresponds to an exact in-plane mount.} and $\alpha$ is the angle of incidence. Further, $r$ is the radius of the diffraction cone and $L$ is the length of line $\overline{AI}$, the path that a light ray takes to strike the grating. Distance $L$ is a characteristic length that sets the scale of the system. On the reflected/diffracted side of the grating (not shown) it can also be used to represent the throw of the system.
+
+\begin{figure}
+\centering
+\includegraphics{yaw1.mps}
+\caption{Angles involved in light incident on a grating with angle $\alpha$ pitch $i$, 
+yaw $\varphi$ and grazing angle $\gamma$. The cone of diffraction has a radius $r$ and an opening angle
+$\gamma$. The light travels along the line $\overline{AI}$, with length $L$, to strike the grating.}\label{fig:3D_angles}
+\end{figure}
+
+From the green triangle in figure~\ref{fig:3D_angles}, it is evident that 
+\begin{equation}
+r = L \sin \gamma , \label{eq:cone}
+\end{equation}
+which describes the radius and opening angle for the diffraction cone. Next, from the blue triangle an expression for pitch can be obtained using
+\begin{subequations}
+\begin{equation}
+\sin i = \frac{\overline{AB}}{L} .
+\end{equation}
+Examining the red triangle, $\overline{AB} = r \cos \alpha$. Combining this with equation~\ref{eq:cone} gives 
+\begin{equation}
+\sin i = \sin \gamma \cos \alpha . \label{eq:pitch}
+\end{equation}
+In an exact in-plane mount, this equation reduces to
+\begin{equation}
+\sin i = \cos \alpha
+\end{equation}
+or
+\begin{equation}
+i + \alpha =  90^{\circ} .
+\end{equation}
+\end{subequations}
+
+An expression for yaw can be derived using the multi-colored triangle (in the plane of the grating in figure~\ref{fig:3D_angles}). To start,
+\begin{subequations}
+\begin{equation}
+\sin \varphi = \frac{\overline{BC}}{\overline{BI}}
+\end{equation}
+Using the red triangle $\overline{BC} = r \sin \alpha$, and from the blue triangle, 
+$\overline{BI} = L \cos i$. Combining these expressions with equation~\ref{eq:cone} gives
+\begin{equation}
+\sin \varphi = \frac{\sin \gamma \sin \alpha}{\cos i} .
+\end{equation}
+Then, $\gamma$ can be eliminated by combining this expression with equation~\ref{eq:pitch} giving the result 
+\begin{equation}
+\sin \varphi = \tan \alpha \tan i .\label{eq:yaw}
+\end{equation}
+\end{subequations}
+
+In Littrow configuration, $\alpha = \delta$, providing fixed relations between pitch and graze angle:
+\begin{equation}
+\sin i = \sin \gamma \cos \delta
+\end{equation}
+and pitch and yaw:
+\begin{equation}
+\sin \varphi = \tan \delta \tan i .
+\end{equation}
+Combining these equations gives
+\begin{equation}
+\sin \varphi = \tan \delta \tan \left(\arcsin \left(\sin \gamma \cos \delta\right) \right) .
+\end{equation} 
+Yaw thus directly determines the cone-opening angle for a grating in Littrow configuration. For example, a yaw of $\varphi \approx 2^{\circ}$ was used to test an off-plane grating with $\delta = 54.7^{\circ}$, resulting in a grazing angle $\gamma$ of a few degrees. Conversely, a yaw of $96^{\circ}$ or $84^{\circ}$ for a $\delta = 63^{\circ}$ echelle grating corresponds to a graze angle of $\gamma \approx 85^{\circ}$.
+
+\end{document}

@@ -1,0 +1,910 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage{cite}
+\input{defines.tex}
+\usepackage{chemfig,chemmacros}
+\usepackage{mhchem}
+
+\title{Reflection gratings}
+\author{Jake McCoy}
+\begin{document}
+\maketitle
+
+
+%\begin{figure}
+%\centering
+%\includegraphics{diffraction_arc63.mps}
+%\caption{test}
+%\end{figure}
+
+%\begin{figure}
+%\centering
+%\includegraphics{diffraction_arc64.mps}
+%\caption{test}
+%\end{figure}
+
+\begin{figure}
+\centering
+%\includegraphics{diffraction_arc29.mps}
+\includegraphics{diffraction_arc67.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.75]{diffraction_arc33.mps}
+\caption{test}
+\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc52.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc65.mps}
+\caption{test}
+\end{figure}
+
+
+
+%\begin{figure}
+%\centering
+%\includegraphics[scale=0.8]{diffraction_arc51.mps}
+%\caption{transmission cone}
+%\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc64.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.5]{diffraction_arc6.mps}
+\caption{reflection cone}
+\end{figure}
+
+%\begin{figure}
+%\centering
+%\includegraphics{diffraction_arc16.mps}
+%\caption{reflection cone}
+%\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc60.mps}
+\includegraphics{diffraction_arc61.mps}
+\includegraphics{diffraction_arc62.mps}
+\caption{test}
+\end{figure}
+
+
+
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.75]{diffraction_arc58.mps}
+\includegraphics[scale=0.75]{diffraction_arc57.mps}
+\caption{test}
+\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.85]{diffraction_arc51.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{master_fab11.mps}
+\includegraphics{master_fab12.mps}
+\includegraphics{master_fab13.mps}
+\includegraphics{master_fab14.mps}
+\includegraphics{master_fab15.mps}
+\includegraphics{master_fab16.mps}
+\includegraphics{master_fab17.mps}
+\includegraphics{master_fab18.mps}
+\includegraphics{master_fab19.mps}
+\caption{off-plane yooooo}\label{fig:off-plane_geometry}
+\end{figure}
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc38.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc37.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{cone1.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{cone2.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc36.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{path_length8.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{path_length7.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{path_length6.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc14.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc13.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.75]{diffraction_arc35.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.75]{diffraction_arc34.mps}
+\caption{test}
+\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc6.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc27.mps}
+\caption{test}
+\end{figure}
+
+
+\begin{figure}
+\centering
+\includegraphics[width=\textwidth]{diffraction_arc2.mps}
+\caption{testing... 1 2 3}
+%\caption{off-plane}\label{fig:off-plane_geometry}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc30.mps}
+\caption{test}
+\end{figure}
+
+\schemestart
+  \chemfig{Si(-[:90]OCH_3)(-[:180]H_3CO)(-[:270]OCH_3)-OCH_3} %TMOS
+  \chemfig{ }
+  \chemfig{ }
+  \chemfig{ }
+  \chemfig{ }
+  \chemfig{ }
+  \chemfig{Si(-[:90]OCH_3)(-[:180]H_3CO)(-[:270]OCH_3)-CH_3} %MTMS
+\schemestop
+
+
+%\schemestart
+%  \chemfig{-[@{b1}]C(-[:90]CH_3)(-[:270]C(=[:0]O)(-[:270]O (-[:270]CH_3)))-CH_2-[@{b2}]}
+%\schemestop
+%\makepolymerdelims{5pt}{b1}{b2} %PMMA
+
+%\schemestart
+%  \chemfig{-[@{b1}]Si(-[:90]CH_3)(-[:270]CH_3)-O-[@{b2}]}
+%\schemestop
+%\makepolymerdelims{5pt}{b1}{b2} %PDMS
+
+\begin{figure}
+\centering
+\includegraphics{reflow_fab1.mps}
+\includegraphics{reflow_fab2.mps}
+\includegraphics{reflow_fab3.mps}
+\includegraphics{reflow_fab4.mps}
+\caption{test}
+\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc28.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc26.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc25.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc24.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc23.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc11.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[scale=1.5]{taste_fab_edit3.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc10.mps}
+\caption{in-plane}\label{fig:in-plane_geometry}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{scattering2.mps}
+\caption{test}
+\end{figure}
+
+
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc21.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc19.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc18.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc17.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc4.mps}
+\caption{test}
+\end{figure}
+
+
+
+
+\begin{figure}
+\centering
+\includegraphics{intersectorus1.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc12.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{scattering3.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{path_length5.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{path_length4.mps}
+\caption{testifkjfjfjfjf}
+\end{figure}
+
+%\begin{figure}
+%\centering
+%\includegraphics{diffraction_arc2.mps}
+%\caption{test}
+%\end{figure}
+
+%\begin{figure}
+%\centering
+%\includegraphics{diffraction_arc9.mps}
+%\caption{test}
+%\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc8.mps}
+\caption{mirror}\label{fig:2D_mirror}
+\end{figure}
+
+\begin{figure}
+\centering 
+\includegraphics{diffraction_arc7.mps}
+\caption{off-plane mirror}\label{fig:off-plane_geometry}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{path_length2.mps}
+\caption{test}
+\end{figure}
+
+\newpage
+%\section{Grating geometry} 
+\section{The Helmholtz equation}
+
+\begin{figure}
+\centering
+\includegraphics{efficiency4.mps}
+\caption{wave}
+\end{figure}
+
+The diffraction grating is a problem in electromagnetism where Maxwell's equations
+%The diffraction grating is a problem in electromagnetism. Let us begin by writing down Maxwell's equations:
+\begin{align}
+\mathbf{\nabla} \times \mathbf{E} &= - \frac{\partial \mathbf{B}}{\partial t} \\
+\mathbf{\nabla} \times \mathbf{H} &= \frac{\partial \mathbf{D}}{\partial t} + \mathbf{J} \\
+\mathbf{\nabla} \cdot \mathbf{D} &= \rho \\
+\mathbf{\nabla} \cdot \mathbf{B} &= 0 
+\end{align}
+are solved with boundary conditions imposed by the surface profile of the grating grooves $\Sigma$.
+A general surface is shown in Fig.~\ref{fig:boundary conditions}: above (below) this interface is ``medium~1~(2)" filled with dielectric and magnetic permeabilities $\epsilon_{1(2)}$ and $\mu_{1(2)}$, assumed to be linear.
+For a such a surface $\Sigma$, the following general boundary conditions for electromagnetism hold:
+\begin{align}
+\mathbf{\hat{n}} \times (\mathbf{E}_1 - \mathbf{E}_2) &= 0 \\
+\mathbf{\hat{n}} \times (\mathbf{H}_1 - \mathbf{H}_2) &= \mathbf{J}_s \\
+\mathbf{\hat{n}} \cdot (\mathbf{D}_1 - \mathbf{D}_2) &= \rho_s \\
+\mathbf{\hat{n}} \cdot (\mathbf{B}_1 - \mathbf{B}_2) &= 0
+\end{align}
+where $\mathbf{\hat{n}}$ is a unit vector normal to the surface and $\mathbf{J}_s$ and $\rho_s$ are the surface current and surface charge densities on $\Sigma$.
+Above and below this interface, Maxwell's equations can be evaluated source-free with $\rho = 0$ and $\mathbf{J} = \mathbf{0}$. 
+Moreover, $\mathbf{D}$ and $\mathbf{B}$ can be eliminated using $\mathbf{D}= \epsilon \mathbf{E}$ and $\mathbf{B} = \mu \mathbf{H}$.
+The partial time derivatives of $\mathbf{D}$ and $\mathbf{B}$ can be handled using time-frequency Fourier transforms:
+\begin{align*}
+\frac{\partial \mathbf{D}(\mathbf{x},t)}{\partial t} = \frac{\partial}{\partial t} \int_{-\infty}^{\infty} \mathbf{D}(\mathbf{x},\omega) e^{-i \omega t} \frac{\,d \omega}{2 \pi} = -i \omega \epsilon \mathbf{E} \\
+\frac{\partial \mathbf{B}(\mathbf{x},t)}{\partial t} = \frac{\partial}{\partial t} \int_{-\infty}^{\infty} \mathbf{B}(\mathbf{x},\omega) e^{-i \omega t} \frac{\,d \omega}{2 \pi} = -i \omega \mu \mathbf{H} .
+\end{align*}
+From these expressions the time-harmonic Maxwell's equations in free space can be written as:
+\begin{align}
+\mathbf{\nabla} \times \mathbf{E} &= i \omega \mu \mathbf{H} \label{eq:time_harmonic_E_curl} \\
+\mathbf{\nabla} \times \mathbf{H} &= - i \omega \epsilon \mathbf{E} \label{eq:time_harmonic_H_curl} \\
+\mathbf{\nabla} \cdot \mathbf{E} &= 0 \label{eq:time_harmonic_E_dot} \\
+\mathbf{\nabla} \cdot \mathbf{H} &= 0 \label{eq:time_harmonic_H_dot}
+\end{align}
+By taking curls of Eq.~\ref{eq:time_harmonic_E_curl} and Eq.~\ref{eq:time_harmonic_H_curl}, using an identity of vector of calculus\footnote{$\mathbf{\nabla} \times \mathbf{\nabla} \times \mathbf{A} = \mathbf{\nabla}(\mathbf{\nabla} \cdot \mathbf{A}) - \nabla^2 \mathbf{A}$} and noting equations \ref{eq:time_harmonic_E_dot} and \ref{eq:time_harmonic_H_dot}, the wave equations for $\mathbf{E}$ and $\mathbf{H}$ can be written in the form of the Helmholtz equation:
+\begin{equation}
+\nabla^2 \mathbf{E,H} + k^2 \mathbf{E,H} = 0 \label{eq:E_helmholtz}
+\end{equation}
+where 
+\begin{equation*}
+k \equiv \omega \sqrt{\epsilon \mu} = \frac{2 \pi}{\lambda}
+\end{equation*}
+is the wave number of radiation.
+Solutions to the Helmholtz equation are plane waves of the form
+\begin{equation*}
+\mathbf{E,H} (\mathbf{r},t) = \mathbf{E_0,H_0} \mathrm{e}^{i (\mathbf{k} \cdot \mathbf{r} - \omega t)} ;
+\end{equation*} 
+this is often written as 
+\begin{equation*}
+\mathbf{E,H} (\mathbf{r}) = \mathbf{E_0,H_0} \mathrm{e}^{i \mathbf{k} \cdot \mathbf{r}} ,
+\end{equation*}
+where the $\mathrm{e}^{-i \omega t}$ dependence is assumed.
+The diffraction grating problem involves solving the Helmholtz equation to find a unique set of outgoing plane waves emergent from boundary conditions for an incident plane wave imposed by the surface of the grating and the properties of media~1 and 2. 
+
+
+\begin{figure}
+\centering
+\includegraphics{efficiency3.mps}
+\caption{Boundary conditions}\label{fig:boundary conditions}
+\end{figure}
+
+\section{The perfectly conducting grating problem}
+Shown in Fig.~\ref{fig:basic_interface} is the cross-section of an example grating interface, where the $\mathbf{\hat{x}}$, $\mathbf{\hat{y}}$ and $\mathbf{\hat{z}}$ axes are taken to be the cross-groove, grating surface normal and groove directions, respectively.
+As a first approximation to the grating problem, let it be assumed that medium~2 is perfectly conducting; limits to this assumption will be discussed (later). 
+Now, the Helmholtz equation need only be solved in medium~1, where $y>f(x)$.
+It is also assumed that the grating is infinitely large in area and that the grating grooves have a shape that can be described by some function $f(x)$ with period $d$. 
+
+\begin{figure}
+\centering
+\includegraphics{efficiency1.mps}
+\caption{Grating interface}\label{fig:basic_interface}
+\end{figure} 
+
+\begin{figure}
+\centering
+\includegraphics{efficiency5.mps}
+\caption{Mirror interface}\label{fig:basic_interface}
+\end{figure} 
+
+The grating problem can often be solved in one of two usual polarizations\footnote{TE and TM are also commonly referred to as P and S, respectively.}: transverse electric (TE) polarization, where $\mathbf{E} = E_z \mathbf{\hat{z}}$, and transverse magnetic (TM) polarization, where $\mathbf{H} = H_z \mathbf{\hat{z}}$. 
+In each of these polarizations, away from the surface, the Helmholtz equation reduces to its scalar form: 
+\begin{equation}
+\nabla^2 u + k^2 u = 0 \label{eq:u_helmholtz}
+\end{equation}
+where $u$ is the scalar field given by 
+\[   
+u = 
+     \begin{cases}
+       E_z, &\text{for TE polarization}\\
+       H_z, &\text{for TM polarization}.\\ 
+     \end{cases}
+\] 
+Because medium~2 is perfectly conducting, $\mathbf{E}_2$ and $\mathbf{H}_2$ are zero and the relevant bounadry conditions on $\Sigma$ become
+\begin{align}
+\mathbf{\hat{n}} \times \mathbf{E} &= 0 \label{eq:E_perf_bound} \\
+\mathbf{\hat{n}} \times \mathbf{H} &= \mathbf{J}_s \label{eq:H_perf_bound}
+\end{align}
+where subscripts for medium~1 have been dropped. 
+For TE polarization Eq.~\ref{eq:E_perf_bound} becomes $\mathbf{\hat{n}} \times u \mathbf{\hat{z}} = 0$ which demands a Dirichlet boundary condition on the surface:
+\begin{equation}
+u(x,f(x),z) = 0 \quad \text{on } \Sigma .
+\end{equation}
+For TM polarization, $\mathbf{E}$ can be written as 
+\begin{equation*}
+\mathbf{E} = \left( \frac{i}{\omega \epsilon} \right) \mathbf{\nabla} \times (u \mathbf{\hat{z}}) = \left(  \frac{i}{\omega \epsilon} \right) \mathbf{\nabla}u \times \mathbf{\hat{z}}
+\end{equation*}
+via Eq.~\ref{eq:time_harmonic_H_curl}.
+Using a vector identity\footnote{$\mathbf{A} \times (\mathbf{B} \times \mathbf{C}) = (\mathbf{A} \cdot \mathbf{C}) \mathbf{B} - (\mathbf{B} \cdot \mathbf{C}) \mathbf{A}$} and noting that $\mathbf{\hat{n}} \cdot \mathbf{\hat{z}} = 0$, Eq.~\ref{eq:E_perf_bound} can be written as
+\begin{equation}
+\mathbf{\hat{n}} \cdot \mathbf{\nabla} u\bigg\rvert_{y=f(x)} \equiv \frac{\partial u}{\partial n}\bigg\rvert_{y=f(x)} = 0 \quad \text{on } \Sigma ;
+\end{equation}
+this is recognized as a Neumann boundary condition. 
+
+Let radiation incident on the grating have wave vector $\mathbf{k'}_n$ in Cartesian coordinates:
+\begin{equation}
+\mathbf{k'} = \left[ {k'}_x \mathbf{\hat{x}} + {k'}_y \mathbf{\hat{y}} + {k'}_z \mathbf{\hat{z}} \right]
+\end{equation}
+The scalar field $u$ is the sum of the incident field $u'$ and the diffracted field $u''$:
+\begin{equation*}
+u \equiv u' + u'' .
+\end{equation*}
+The incident field is then of the form
+\begin{equation*}
+u'(x,y,z) = u'_0 \mathrm{e}^{i \mathbf{k'} \cdot \mathbf{r}} = u'_0 \mathrm{e}^{i (k'_x x + k'_y y + k'_z z)} ,
+\end{equation*}
+which satisfies the Helmholtz equation.
+Due to the linearity of the $\mathbf{\nabla}^2$ operator, the diffracted field also satisfies the Helmholtz equation
+\begin{equation}
+\nabla^2 u'' + k^2 u'' = 0 \quad \text{for } y > f(x). \label{eq:u_helmholtz_diff}
+\end{equation}
+with the following boundary conditions:
+\begin{align}
+u''(x,f(x),z) &= -u'(x,f(x),z) & \text{for TE polarized radiation on }& \Sigma \label{eq:diff_TE_boundary}  \\
+\frac{\partial u''}{\partial n}\bigg\rvert_{y=f(x)} &= - \frac{\partial u'}{\partial n}\bigg\rvert_{y=f(x)} & \text{for TM polarized radiation on }& \Sigma \label{eq:diff_TM_boundary}
+\end{align}
+Because $u'(x+d,y,z) = u'(x,y,z) \mathrm{e}^{i k'_x d}$, $u''$ can be shown to exhibit the same periodicity in $x$ through examination of the boundary conditions. 
+For TE polarization on $\Sigma$ (Eq.~\ref{eq:diff_TE_boundary}),
+\begin{align*}
+u''(x+d,f(x),z) &= - u'(x+d,f(x),z) \\
+&= - u'(x,f(x),z) \mathrm{e}^{i k'_x d} \\
+&= u''(x,f(x),z) \mathrm{e}^{i k'_x d} ,
+\end{align*}
+which shows that diffracted field has $x$ periodicity with period $d$. 
+This can also be demonstrated for TM polarization on $\Sigma$ by noting that
+\begin{equation*}
+\frac{\partial u'(x,y,z)}{\partial n} = i u'(x,y,z) (k'_x \mathbf{\hat{n}} \cdot \mathbf{\hat{x}} + k'_y \mathbf{\hat{n}} \cdot \mathbf{\hat{y}})
+\end{equation*}
+and imposing the condition in Eq.~\ref{eq:diff_TM_boundary}. 
+Thus, the diffracted field can be written as 
+\begin{equation}
+u''(x,y,z) = v(x,y,z) \mathrm{e}^{i k'_x x} , \label{eq:diff_v}
+\end{equation}
+where $v(x,y,z)$ is some function with periodicity $d$ in $x$:
+\begin{equation*}
+v(x+d,y,z) = v(x,y,z) .
+\end{equation*}
+While the behavior of $v(x,y,z)$ in $y$ is unknown at this stage, due to symmetry in $z$, this function can be written as
+\begin{equation}
+v(x,y,z) = v(x,y) \mathrm{e}^{i k'_z z} . \label{eq:v_z}
+\end{equation}
+Then, a general form for $v(x,y)$, which is known to be periodic in $x$, can be reprsented with a Fourier series:
+\begin{equation}
+v(x,y) = \sum_{n = - \infty}^{\infty} v_n(y) \mathrm{e}^{i n K x} , \label{eq:v_fourier}
+\end{equation}
+where $K$ is the grating wave number: 
+\begin{equation*}
+K \equiv \frac{2 \pi}{d} .
+\end{equation*}
+Finally, the diffracted field can be written as
+\begin{equation}
+u''(x,y,z) = \mathrm{e}^{i k'_z z} \sum_{n = - \infty}^{\infty} v_n(y) \mathrm{e}^{i k''_{x,n} x} , \label{eq:diff_gen_sum}
+\end{equation}
+where
+\begin{equation}
+{k''}_{x,n} \equiv {k'}_x + n K .
+\end{equation}
+Inserting Eq.~\ref{eq:diff_gen_sum} into the Helmholtz equation (Eq.~\ref{eq:u_helmholtz_diff}) gives
+\begin{equation*}
+\sum_{n = - \infty}^{\infty} \left[ \frac{d^2 v_n(y)}{dx^2} + {k''}_{y,n}^2 v_n(y) \right] \mathrm{e}^{i k'_n x} = 0 ,
+\end{equation*}
+where
+\begin{equation}
+{k''}_{y,n} \equiv \sqrt{k^2 - {k''}_{x,n}^2 - {k'}_z^2} ,
+\end{equation}
+which can be real or imaginary depending on $n$.
+Since $\sum_{n = - \infty}^{\infty} 0 = 0$, the differential equation to solve for each $n$ is
+\begin{equation}
+\frac{d^2 v_n(y)}{dx^2} + {k''}_{y,n}^2 v_n(y) = 0 ;
+\end{equation}
+a general solution is of the form %do I need to split up real and imaginary k's as in pg 10 of Petit?
+\begin{equation}
+v_n(y) = A_n \mathrm{e}^{-i {k''}_{y,n} y} + B_n \mathrm{e}^{i {k''}_{y,n} y} .
+\end{equation}
+However, it must be that $A_n = 0$ for all $n$ for two reasons:
+\begin{enumerate}
+\item $\mathrm{e}^{-i {k''}_{y,n} y}$ represents an incoming wave for real ${k''}_{y,n}$; the diffracted field is outgoing by defintion.
+\item $\mathrm{e}^{-i {k''}_{y,n} y}$ is an unbounded exponential function for imaginary ${k''}_{y,n}$.
+\end{enumerate}
+Restoring Eqs.~\ref{eq:diff_v}, \ref{eq:v_z} and \ref{eq:v_fourier}, the diffracted field is $u'' = \sum_{n = - \infty}^{\infty} {u''}_n$, where
+\begin{equation}
+{u''}_n \equiv B_n \mathrm{e}^{i \mathbf{k''}_n \cdot \mathbf{r}}
+\end{equation}
+is the diffracted field in order $n$ and $\mathbf{k''}_n$ is the corresponding diffracted wave wave vector given by
+\begin{align}
+\begin{split}
+\mathbf{k''}_n &= \left[ {k''}_{x,n} \mathbf{\hat{x}} + {k''}_{y,n} \mathbf{\hat{y}} + {k'}_z \mathbf{\hat{z}} \right] \\
+\mathbf{k''}_n &= \left[ ({k'}_x + n K) \mathbf{\hat{x}} + \sqrt{k^2 - ({k'}_x + n K)^2 - {k'}_z^2} \mathbf{\hat{y}} + {k'}_z \mathbf{\hat{z}} \right] .
+\end{split}
+\end{align}
+
+\section{The grating equation}
+
+\newpage
+
+Radiation of wavelength $\lambda$ incident on a reflection grating with a wave vector $\mathbf{k}_0$ results in a series of $n$ diffracted rays with wave vectors $\mathbf{k''}_n$. Each of these rays corresponds to an interference fringe with a position determined by the path length difference $\Delta s$ picked up by rays incident on two adjacent groove facets; constructive interference occurs when $\Delta s$ must be equal to an integer number of wavelengths:
+\begin{equation*}
+\Delta s = n \lambda , \label{eq:constructive_interference}
+\end{equation*}
+where $n$, referred to as the order number, is any real integer that satisifies this relation given the geometry of the wave-grating interface. 
+
+\begin{figure}
+\centering
+\includegraphics{path_length1.mps}
+\caption{grating path length difference.}\label{fig:path_length}
+\end{figure}
+
+As an example, consider the special case where $\mathbf{k}_0$ is restricted to the plane orthogonal to the groove direction of a grating interface $\Sigma$ (i.e.\ the $x-y$ plane; see Figure~\ref{fig:path_length}), incident at an angle $\alpha$ measured relative to the grating normal. 
+By symmetry the $n^{\text{th}}$ order diffracted wave vector $\mathbf{k''}_n$ will also be restricted to the $x-y$ plane, with some angle $\beta$ measured relative to the grating normal. 
+As shown in Figure~\ref{fig:path_length}, between any two adjacent grooves with spacing $d$, a path length difference $\Delta s_1 = d \sin(\alpha)$ is picked up as rays are incident on the grating (shown in blue) and a path length difference $\Delta s_2 = d \sin(\beta)$ is picked up as a ray is diffracted to an angle $\beta$ (shown in red). Inserting the total path length difference $\Delta s = \Delta s_1 + \Delta s_2$ into equation~\ref{eq:constructive_interference} gives a special case of the grating equation: 
+\begin{equation}
+\sin(\alpha) + \sin(\beta) = \frac{n \lambda}{d} . \label{eq:in-plane_grating}
+\end{equation}
+This geometry, referred to as \emph{in-plane} diffraction, can be illustrated two-dimenisonally, as seen in Figure~\ref{fig:in-plane_geometry}.  
+A detector, such as a photodiode, could be used to measure the intensity of each diffracted order of a monochromatic wave by rotating its position about the point of incidence, %(point $I$)
+sweeping the circumference of a circle. 
+
+%any possible diffracted order will lie on the circumference of a circle with radius $r=L$, the distance between the incident point on the grating and the image plane (i.e. the throw of the system).
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc1.mps}
+\caption{in-plane}\label{fig:in-plane_geometry}
+\end{figure}
+
+However, in general $\mathbf{k}_0$ is not confined to the $x-y$ plane and instead has some $z$-component. Let $\gamma$ be the angle between $\mathbf{k}_0$ and the central groove direction (i.e. line $\overline{CI}$ in Figure~\ref{fig:off-plane_geometry}) so that $\sin(\gamma)$ is the ratio of $\mathbf{k}_0$ to its projection in the $x-y$ plane (in the direction of $\overline{AC}$ in Figure~\ref{fig:off-plane_geometry}). Then, path length differences are reduced by a factor of $\sin(\gamma)$:
+\begin{equation*}
+\Delta s \rightarrow \Delta s \sin(\gamma) = n \lambda , \label{fig:modified_path_length}
+\end{equation*}
+resulting in the generalized grating equation
+\begin{equation}
+\sin(\alpha) + \sin(\beta) = \frac{n \lambda}{d \sin(\gamma)} , \label{eq:off-plane_grating}
+\end{equation}
+which reduces to equation~\ref{eq:in-plane_grating} when $\gamma = \pi/2$. In this geometry, diffracted orders lie on the surface of a cone with opening angle $2\gamma$ and radius 
+\begin{equation}
+r = L \sin(\gamma), \label{eq:cone_radius}
+\end{equation}
+referencing the green triangle in Figure~\ref{fig:off-plane_geometry}.
+
+\begin{figure}
+\centering
+\includegraphics{diffraction_arc3.mps}
+\caption{off-plane}\label{fig:off-plane_geometry}
+\end{figure}
+
+Equation for graze angle on the plane of the grating:
+\begin{equation}
+\sin(\eta) = \sin(\gamma) \cos(\alpha)
+\end{equation}
+
+Equation for grating yaw ($\varphi = \pi / 2$ corresponds to in-plane):
+\begin{equation}
+\sin(\varphi) = \tan(\alpha) \tan(\eta)
+\end{equation}
+
+Equation for graze angle on the blazed groove facet:
+\begin{equation}
+\sin(\zeta) = \sin(\gamma) \cos(\delta - \alpha)
+\end{equation}
+
+Blaze wavelength given radiation only sees facet with angle $\delta$:
+\begin{equation}
+n \lambda_{\text{blaze}} = d \sin(\gamma) [\sin(\alpha) + \sin(2 \delta - \alpha)]
+\end{equation}
+
+Blaze wavelength given radiation only sees facet with angle $\delta$, in Littrow configuration ($\alpha = \delta$):
+\begin{equation}
+n \lambda_{\text{blaze}}^{\text{Littrow}} = 2 d \sin(\gamma) \sin(\delta)
+\end{equation}
+
+Definition of spectral resolution:
+\begin{equation}
+R = \frac{\lambda}{\Delta \lambda}
+\end{equation}
+
+Theoretical maximum spectral resolution given the number of illuminated grooves $N$:
+\begin{equation}
+R = n N
+\end{equation}
+
+Theoretical resolution given a telescope spatial resolution $B$, neglecting aberrations:
+\begin{equation}
+R = \frac{(\sin(\alpha) + \sin(\beta)) \sin(\gamma)}{B \cos(\beta)}
+\end{equation}
+
+Relation between telescope spatial resolution $B$ and spread in diffracted angle $\Delta \beta$:
+\begin{equation}
+B = \sin(\gamma) \Delta \beta
+\end{equation}
+
+%\subsection{Pitch and yaw}
+
+%In practice, grating geometry might be set by adjusting the principal axes \emph{pitch}, \emph{yaw} and \emph{roll}. In particular, assuming zero roll, pitch and yaw can be used to place a grating in Littrow configuration for a beamline test campaign. This is illustrated in figure~\ref{fig:off-plane_geometry}, where $\eta$ is the pitch angle\footnote{Note: The word `pitch' is also used as a synonym for groove spacing $d$, which presumably could lead to confusion.}, $\varphi$ is the yaw angle\footnote{Note: the zero-point of yaw is arbritrary. Here, it is measured realtive to the groove direction. In this case, $\varphi = 0^{\circ}$, $\pm 180^{\circ}$, etc. corresponds to an exact off-plane mount and $\varphi \pm 90^{\circ}$, etc. corresponds to an exact in-plane mount.} and $\alpha$ is the angle of incidence. Further, $r$ is the radius of the diffraction cone and $L$ is the length of line $\overline{AI}$, the path that a light ray takes to strike the grating. Distance $L$ is a characteristic length that sets the scale of the system. On the reflected/diffracted side of the grating (not shown) it can also be used to represent the throw of the system.
+
+%\subsection{Reflectance}
+
+%\section{Resolving power}
+
+\newpage
+%\section{Efficiency}
+Consider a plane wave incident on a grating interface with wave vector
+\begin{subequations}
+\begin{equation}
+\mathbf{k}_0 = \alpha \mathbf{\hat{x}} - \beta \mathbf{\hat{y}}  + \gamma \mathbf{\hat{z}} ,
+\end{equation}
+where $\alpha$, $\beta$ and $\gamma$ are all positive and the minus sign indicates that the incident wave is oriented downward in $y$. 
+Figure~\ref{fig:grating_interface} shows the projection of this configuration in the $x-y$ plane.
+Above the grating interface (in $y$) the medium features permeabilities $\epsilon_{+}$ and $\mu_{+}$; below, $\epsilon_{-}$ and $\mu_{-}$. 
+The norm squared of the wave vector is 
+\begin{equation}
+\mathbf{k}_0 \cdot \mathbf{k}_0 = \omega^2 \epsilon_{+} \mu_{+} = \alpha^2 + \beta^2 + \gamma^2 .
+\end{equation}
+\end{subequations}
+These vector components can be described with angles $\theta$ and $\phi$.
+Angle $\theta$ is measured about $\mathbf{\hat{z}}$ such that the components of $\mathbf{k_0}$ are
+\begin{equation}
+\begin{split}
+\frac{\mathbf{k}_0}{k_0} \cdot \mathbf{\hat{x}} = - \cos \left( \theta \right)  \\
+\frac{\mathbf{k}_0}{k_0} \cdot \mathbf{\hat{y}} = \sin \left( \theta \right) .
+\end{split}
+\end{equation}
+Angle $\phi$ describes the projection along the $\mathbf{\hat{z}}$ direction such that $\phi =0$ corresponds to the $x-y$ plane 
+(this angle is complementary to the cone-opening angle in the grating equation). 
+For a general incident plane wave, the components can then be written as
+\begin{equation}
+\left( \alpha , -\beta , \gamma \right) = \omega \sqrt{\epsilon_{+} \mu_{+}} \left( \sin \left( \theta \right) \cos \left( \phi \right) , - \cos \left( \theta \right) \cos \left( \phi \right), \sin \left( \phi \right) \right) .
+\end{equation}
+
+\begin{figure}
+\centering
+\includegraphics{efficiency1.mps}
+\caption{Grating interface}\label{fig:grating_interface}
+\end{figure}
+
+The spatial components of the corresponding electric and magnetic fields can be written as
+\begin{equation}
+\begin{split}
+\mathbf{E}_0 = \mathbf{p} e^{i \left( \alpha x - \beta y + \gamma z \right)} \\
+\mathbf{H}_0 = \mathbf{s} e^{i \left( \alpha x - \beta y + \gamma z \right)} ,
+\end{split}
+\end{equation} 
+where $\mathbf{p}$ and $\mathbf{s}$ describe the amplitude and polarization of the electromagnetic wave.
+By making the assumption that the grating interface is uniform along the $z$-axis, electric and magnetic fields can be written as
+\begin{equation}
+\begin{split}
+\mathbf{E} \equiv \mathbf{E} \left( x,y,z \right) = \mathbf{E}\left( x,y \right) e^{i \gamma z} \\
+\mathbf{H} \equiv \mathbf{H} \left( x,y,z \right) = \mathbf{H}\left( x,y \right) e^{i \gamma z}                 \label{eq:z-symmetry}
+\end{split} 
+\end{equation}
+where similar to the time component, translation in $z$ only introduces a phase change.
+Maxwell's equations in free space are
+\begin{subequations}
+\begin{equation}
+\mathbf{\nabla} \times \mathbf{E} = i \omega \mu \mathbf{H} \label{eq:faraday}
+\end{equation}
+\begin{equation}
+\mathbf{\nabla} \cdot \mathbf{D} = 0 \label{eq:gauss}
+\end{equation}
+\begin{equation}
+\mathbf{\nabla} \times \mathbf{H} = - i \omega \mu \mathbf{E} \label{eq:ampere}
+\end{equation}
+\begin{equation}
+\mathbf{\nabla} \cdot \mathbf{B} = 0 \label{eq:magnetic_monopoles}
+\end{equation}
+\end{subequations}
+Noting that, from equation~\ref{eq:z-symmetry},
+\begin{equation}
+\begin{split} 
+\frac{\partial E_x}{\partial z} = i \gamma E_x \\ \label{eq:z-components}
+\frac{\partial E_y}{\partial z} = i \gamma E_y
+\end{split}
+\end{equation}
+equation~\ref{eq:faraday} becomes 
+\begin{equation}
+\begin{split}
+\mathbf{\nabla} \times \mathbf{E} \label{eq:faraday_full}
+= \left( \frac{\partial E_z}{\partial y} - \frac{\partial E_y}{\partial z} \right) \mathbf{\hat{x}}
++ \left( \frac{\partial E_x}{\partial z} - \frac{\partial E_z}{\partial x} \right) \mathbf{\hat{y}}
++ \left( \frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y} \right) \mathbf{\hat{z}} = \\
+= \left( \frac{\partial E_z}{\partial y} - i \gamma E_y \right) \mathbf{\hat{x}}
++ \left( i \gamma E_x - \frac{\partial E_z}{\partial x} \right) \mathbf{\hat{y}}
++ \left( \frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y} \right) \mathbf{\hat{z}} = \\
+= i \omega \mu \left(H_x \mathbf{\hat{x}} + H_y \mathbf{\hat{y}} + H_z \mathbf{\hat{z}} \right) . 
+\end{split}
+\end{equation}
+Similarly, equation~\ref{eq:ampere} becomes
+\begin{equation}
+\begin{split}
+\mathbf{\nabla} \times \mathbf{H} \label{eq:ampere_full}
+= \left( \frac{\partial H_z}{\partial y} - \frac{\partial H_y}{\partial z} \right) \mathbf{\hat{x}}
++ \left( \frac{\partial H_x}{\partial z} - \frac{\partial H_z}{\partial x} \right) \mathbf{\hat{y}}
++ \left( \frac{\partial H_y}{\partial x} - \frac{\partial H_x}{\partial y} \right) \mathbf{\hat{z}} = \\
+= \left( \frac{\partial H_z}{\partial y} - i \gamma H_y \right) \mathbf{\hat{x}}
++ \left( i \gamma H_x - \frac{\partial H_z}{\partial x} \right) \mathbf{\hat{y}}
++ \left( \frac{\partial H_y}{\partial x} - \frac{\partial H_x}{\partial y} \right) \mathbf{\hat{z}} = \\
+= - i \omega \mu \left(E_x \mathbf{\hat{x}} + E_y \mathbf{\hat{y}} + E_z \mathbf{\hat{z}} \right) . 
+\end{split}
+\end{equation}
+Together, equations \ref{eq:faraday_full} and \ref{eq:ampere_full} give a set of six equations
+\begin{align*}
+i \omega \mu H_x &= \frac{\partial E_z}{\partial y} - i \gamma E_y	& 
+-i \omega \mu E_x &= \frac{\partial H_z}{\partial y} - i \gamma H_y	\\
+i \omega \mu H_y &= i \gamma E_x - \frac{\partial E_z}{\partial x}	& 
+-i \omega \mu E_y &= i \gamma H_x - \frac{\partial H_z}{\partial x}	\\
+i \omega \mu H_z &=  \frac{\partial E_y}{\partial x} - \frac{\partial E_x}{\partial y}	& 
+-i \omega \mu E_z &= \frac{\partial H_y}{\partial x} - \frac{\partial H_x}{\partial y} ,
+\end{align*}
+which can be used to solve for the transverse components of the fields given by
+\begin{equation}
+\begin{split}
+\mathbf{E}_T = \mathbf{E} - E_z \mathbf{\hat{z}} \\
+\mathbf{H}_T = \mathbf{H} - H_z \mathbf{\hat{z}} .
+\end{split}
+\end{equation}
+The components of $\mathbf{E}$ are
+\begin{equation}
+\begin{split}
+E_x &= \frac{i}{\omega^2 \epsilon \mu - \gamma^2} \left(\gamma \frac{\partial E_z}{\partial x} + \mu \omega \frac{\partial H_z}{\partial y} \right) \\
+E_y &= \frac{i}{\omega^2 \epsilon \mu - \gamma^2} \left(\gamma \frac{\partial E_z}{\partial y} - \epsilon \omega \frac{\partial H_z}{\partial x} \right) 
+\end{split}
+\end{equation}
+and the components of $\mathbf{H}$ are
+\begin{equation}
+\begin{split}
+H_x &= \frac{i}{\omega^2 \epsilon \mu - \gamma^2} \left(\gamma \frac{\partial H_z}{\partial x} - \mu \omega \frac{\partial E_z}{\partial y} \right) \\
+H_y &= \frac{i}{\omega^2 \epsilon \mu - \gamma^2} \left(\gamma \frac{\partial H_z}{\partial y} + \epsilon \omega \frac{\partial E_z}{\partial x} \right) .
+\end{split}
+\end{equation}
+Ignoring translations in $z$, as to just consider $\mathbf{E}(x,y)$ and $\mathbf{H}(x,y)$, the expressions
+\begin{equation}
+\begin{split}
+\mathbf{\nabla} E_z (x,y) = \frac{\partial E_z (x,y)}{\partial x} \mathbf{\hat{x}} + \frac{\partial E_z (x,y)}{\partial y} \mathbf{\hat{y}} \\ 
+\mathbf{\nabla} H_z (x,y) = \frac{\partial H_z (x,y)}{\partial x} \mathbf{\hat{x}} + \frac{\partial H_z (x,y)}{\partial y} \mathbf{\hat{y}}
+\end{split}
+\end{equation}
+and
+\begin{equation}
+\begin{split}
+\mathbf{\nabla} \times E_z (x,y) \mathbf{\hat{z}} = \frac{\partial E_z (x,y)}{\partial y} \mathbf{\hat{x}} - \frac{\partial E_z (x,y)}{\partial x} \mathbf{\hat{y}} \\
+\mathbf{\nabla} \times H_z (x,y) \mathbf{\hat{z}} = \frac{\partial H_z (x,y)}{\partial y} \mathbf{\hat{x}} - \frac{\partial H_z (x,y)}{\partial x} \mathbf{\hat{y}}
+\end{split}
+\end{equation}
+can be used to write the transverse fields as
+\begin{equation}
+\begin{split}
+\mathbf{E}_T (x,y) = \frac{i}{\omega^2 \epsilon \mu - \gamma^2} \left(\gamma \mathbf{\nabla} E_z (x,y) + \omega \mu \mathbf{\nabla} \times H_z (x,y) \mathbf{\hat{z}} \right) \\
+\mathbf{H}_T (x,y) = \frac{i}{\omega^2 \epsilon \mu - \gamma^2} \left(\gamma \mathbf{\nabla} H_z (x,y) + \omega \mu \mathbf{\nabla} \times E_z (x,y) \mathbf{\hat{z}} \right) ,
+\end{split}
+\end{equation}
+which will be used to solve modified Helmholtz equations with boundary conditions imposed by the grating interface, similar to a waveguide.
+
+The modified Helmholtz equaitions come from first combining equations \ref{eq:faraday} and \ref{eq:ampere} to give
+\begin{equation}
+\begin{split}
+\mathbf{\nabla} \times \mathbf{\nabla} \times \mathbf{E} = \omega^2 \mu \epsilon \mathbf{E} \\
+\mathbf{\nabla} \times \mathbf{\nabla} \times \mathbf{H} = \omega^2 \mu \epsilon \mathbf{H} .
+\end{split}
+\end{equation}
+Using the vector identity 
+$$\mathbf{\nabla} \times \mathbf{\nabla} \times \mathbf{A} = \mathbf{\nabla} \left( \mathbf{\nabla} \cdot \mathbf{A} \right) - \nabla^2 \mathbf{A}$$
+and equation~\ref{eq:z-components}, these equations can be written as
+\begin{equation}
+\begin{split}
+\mathbf{\nabla} \times \mathbf{\nabla} \times \left(e^{i \gamma z} \mathbf{E}(x,y) \right) = - \nabla^2 \left( e^{i \gamma z} \mathbf{E}(x,y) \right) = \omega^2 \mu \epsilon e^{i \gamma z} \mathbf{E}(x,y) \\
+\mathbf{\nabla} \times \mathbf{\nabla} \times \left(e^{i \gamma z} \mathbf{H}(x,y) \right) = - \nabla^2 \left( e^{i \gamma z} \mathbf{H}(x,y) \right) = \omega^2 \mu \epsilon e^{i \gamma z} \mathbf{H}(x,y) .
+\end{split}
+\end{equation}
+Then, using the vector identity
+$$\nabla^2 \left( \psi \mathbf{A} \right) = \mathbf{A} \nabla^2 \psi + 2 \left( \mathbf{\nabla} \psi \cdot \mathbf{\nabla} \right) \mathbf{A} + \psi \nabla^2 \mathbf{A} $$,
+these become
+
+\bibliography{references}{}
+\bibliographystyle{ieeetr}
+\end{document}

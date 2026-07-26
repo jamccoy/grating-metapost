@@ -1,0 +1,95 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[margin=0.75in]{geometry}
+\title{On the UV echelle grating \ldots}
+\author{Jake McCoy}
+\begin{document}
+\maketitle
+
+\begin{figure}
+\centering
+\includegraphics[scale=1.25]{UV3.mps}
+\caption{test}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[scale=1.25]{UV2.mps}
+\caption{test}
+\end{figure}
+
+\section{Grating equation}
+The location of orders a grating is described the the general grating equation
+\begin{equation}
+\sin(\alpha) + \sin(\beta) = \frac{n \lambda}{d \sin(\gamma)}\label{eq:grating_equation}
+\end{equation}
+where $\alpha$ is the angle of incidence, $\beta$ is the diffracted angle for light with wavelength $\lambda$ 
+and diffraction order $n$. Further, $\gamma$ is the graze angle which defines the half-angle opening for the 
+cone of diffraction and $d$ is the regular spacing between the grating grooves. 
+If the grating was used in an exact plane mount, the graze angle would be $\gamma = 90^{\circ}$. 
+However, this is not the case as the grating is rotated $6^{\circ}$ about its normal relative to an in-plane mount. 
+Let us define a principle axis yaw angle $\varphi$ measured relative to an exact off-plane mount 
+(see Fig.~\ref{fig:angles}) so that $\varphi = 90^{\circ} \pm 6^{\circ}$ for the echelle. 
+Let us also define a priciple axis pitch angle $i$, measured realtive to the plane of the grating (see also Fig.~\ref{fig:angles}). 
+Using simple trigonometry it can be shown that
+\begin{equation}
+\sin(\varphi) = \tan(i) \tan(\alpha)\label{eq:yaw}
+\end{equation}
+and
+\begin{equation}
+\sin(i) = \sin(\gamma) \cos(\alpha) .\label{eq:pitch}
+\end{equation}
+Solving equation~\ref{eq:yaw} for $i$ and inserting into equation~\ref{eq:pitch} 
+allows one to arrive at an expression for $\gamma$ in terms of $\varphi$ and $\alpha$. 
+Since we are interested in how the echelle performs in Littrow configuration, let us take $\alpha = \delta$. 
+Given $\varphi = 90^{\circ} \pm 6^{\circ}$, this yields $\gamma = 84.65^{\circ}$ 
+for a typical echelle grating ($\delta = 63^{\circ}$) and $\gamma = 85^{\circ}$ for a 
+grating etched from a $\langle 100 \rangle$ oriented silicon (Si) wafer. 
+The latter yields $\delta = 54.7^{\circ}$, which is the angle between $\{100\}$ and $\{111\}$ planes in Si.
+
+\begin{figure}
+\centering
+\includegraphics{yaw1.mps}
+\caption{Geometry of the incidence angle $\alpha$ as it is principe axis angles yaw $\varphi$ and pitch $i$.}\label{fig:angles}
+\end{figure}
+
+\section{Typical parameters}
+Let us assume we are interested in the Ly-$\alpha$ line and take $\lambda = 1216$~\AA. 
+Nominally the echelle has a $\delta = 63^{\circ}$. 
+We may able to achieve this angle in Si with a custom cut wafer. 
+However, we are able to fabricate a $\delta = 54.7^{\circ}$ symmettric grating from an off-the-shelf $\langle 100 \rangle$ wafer. 
+Here are some variations on the grating that may be of interest. 
+\subsection{Nominal echelle grating}
+The nominal groove density for a $\delta = 63^{\circ}$ grating is 87~grooves/mm which translates to $d = 11.49$~$\mu$m. 
+The corresponding peak order value in Littrow, determined from equation~\ref{eq:grating_equation} setting 
+$\alpha = \beta = \delta = 63^{\circ}$ and taking $\gamma = 84.65^{\circ}$, is $n = -167.711$ 
+which of course must get rounded to the nearest integer $n = -168$ 
+(the order is negative because it lies on the side of the arc opposite to 0-order). 
+\subsection{$\langle 100 \rangle$ Si grating with 87~grooves/mm}
+If the blaze angle is changed but groove density is kept the same, the peak order in Littrow configuration changes. 
+Taking $\alpha = \beta = \delta = 54.7^{\circ}$, $\gamma = 85^{\circ}$ and $d = 11.49$~$\mu$m yields 
+a peak of order $n = -153.726$, which gets rounded to $n =-154$.
+\subsection{$\langle 100 \rangle$ Si grating with peak order $n = -168$}
+If the blaze angle changes but the same peak order is desired, then the groove density must be adjusted accordingly. 
+Taking $\alpha = \beta = \delta = 54.7^{\circ}$, $\gamma = 85^{\circ}$ and $n = 168$ 
+gives $d = 12.54$~$\mu$m, or 79.75~grooves/mm. 
+However, it may be more accurate to use the un-rounded value $n = 167.711$ which yields $d = 12.56$~$\mu$m, or 79.61~grooves/mm. 
+
+\section{Groove geometry}
+A grating etched from a $\langle 100 \rangle$ will resemble a sawtooth whose angles are dictated by the crystal structure of Si. 
+
+\begin{figure}
+\centering
+\includegraphics{UV1.mps}
+\caption{ideal sawtooth}\label{fig:ideal_100}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics{UV_rev1.mps}
+\caption{ideal sawtooth}\label{fig:ideal_311}
+\end{figure}
+
+
+\end{document}

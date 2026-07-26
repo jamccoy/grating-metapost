@@ -1,0 +1,30 @@
+# MetaPost / LaTeX build output (regenerate with mpost, see README)
+*.mps
+*.eps
+*.png
+*.pdf
+*.log
+*.aux
+*.mpx
+*.dvi
+*.bbl
+*.blg
+*.tmp
+*.[0-9]
+mp??????.tex
+mpxerr.tex
+mpxerr.dvi
+
+# Editor/OS junk
+*~
+.DS_Store
+.goutputstream-*
+
+# Keep hand-picked README preview images
+!README-assets/*.png
+
+# Claude Code session state
+.claude/
+
+# No MetaPost content, not part of this repo
+ebit/

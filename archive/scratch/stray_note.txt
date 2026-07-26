@@ -1,0 +1,58 @@
+Most x-ray grating spectrographs start with a set of Wolter-type telescope optics that images objects at practically infinite distance onto a detector at the telescope focal plane. 
+An ideal on-axis point source gives rise to an intensity distribution at the telescope focus that describes the angular on-axis point-spread function (PSF) of the telescope. 
+X-ray telescopes need large apertures, ideally on the order of a square meter, to collect enough photons from faint sources in a reasonable amount of time.  
+Individual x-ray gratings of that size can not be fabricated with today's technology and hence the telescope aperture is tiled with an array of co-aligned smaller gratings that are partitioned into modular arrays.
+
+The paucity of x-ray photons in astrophysical spectral signatures of interest, combined with the fundamental difficulties of x-ray total external reflection, leads to a practical inability to re-collimate radiation collected by the telescope before it is incident on a grating. 
+%As an alternative strategy, grating arrays can be positioned to intercept the radiation coming to a focus in the telescope while an imaging detector placed at the focal plane is used to record the dispersed spectra. %spectrum?
+%In this case, order separation is carried out not by a secondary grating or prism as in a typical echelle spectrometer, but rather by the energy-dispersive response of the imaging detector, so that further reflections are not necessary. % \cite{Cash91}. 
+%Moreover, without an entrance slit or pinhole, the entire image collected by the Wolter-I optics passes through the spectrometer and as a result, high-resolution spectroscopy with such an instrument is functionally limited to point sources. % \cite{schwartz_2011}. 
+As an alternative strategy, an objective grating array is placed in the converging beam of the telescope such that diffracted x-rays of a given wavelength are focused into distinct diffraction orders. 
+An imaging detector placed at the focal plane is used to record the dispersed spectra and to carry out order separation with it's energy-dispersive response. % \cite{Cash91}. 
+Moreover, without an entrance slit or pinhole, the entire image collected by the telescipe optics passes through the spectrograph, and as a result, high-resolution spectroscopy with such an instrument is functionally limited to point sources. % \cite{schwartz_2011}. 
+
+%Typically, an objective grating array is placed in the converging beam of the telescope, such that diffracted x-rays of a given wavelength are focused into distinct diffraction orders.  The primary goal of the optical design is to maximize the spectral resolving power $R$ over the wavelength band of interest. 
+The primary goal of the optical design is to maximize the spectral resolving power, $R$, over the wavelength band of interest. 
+This is accomplished by placing the gratings as close as possible to the telescope mirrors and on the surface of a Rowland torus that also contains the telescope focus \cite{Beuer}.  
+A sharp spectrum is then formed along the Rowland torus surface.  
+High spectral sensitivity enabled by high effective area is also required to achieve sufficient signal to noise from faint sources. 
+The effective area of an x-ray grating spectrograph is the product of the mirror effective area that feeds into the grating array, transmission through filters, the detector quantum efficiency, the fraction of the grating array not occupied by support structures or gaps, and the diffraction efficiency of the collected diffraction orders.
+Resolving power and spectral sensitivity usually are not limited by the optical design, but by the size of the telescope PSF and the ability to blaze x-rays efficiently into high diffraction orders. 
+With the grating array close to the telescope mirrors, $R$ can be estimated to first order as the ratio of diffraction angle over the angular PSF width.
+
+
+Diffraction gratings used for x-ray astronomy are generally periodic along a single direction (1D gratings). 
+This is described by the \emph{grating wave vector}, $\mathbf{K}$, which points from one grating groove to the next and has a magnitude $|\mathbf{K}| = 2 \pi / p$, where $p$ is the grove period. %$K = |\mathbf{K}|$ is the \emph{grating wavenumber}
+Depending on the choice of diffraction geometry, both the direction and magnitude of $\mathbf{K}$ in general can change as a function of position on the grating. 
+The result of an incident x-ray wavefront with a wave vector $\mathbf{k}_\text{i}$ interacting with a grating structure defined by $\mathbf{K}$ is a set of diffracted-wave vectors each written as $\mathbf{k}_m$, where $m = 0, \pm 1, \pm 2, \pm 3 \ldots$ denotes the diffracted order number while $|\mathbf{k}_m|=|\mathbf{k}_\text{i}|$. 
+This scenario can be defined by 
+\begin{equation}\label{eq:vector_grat}
+    \mathbf{k}_m^{(s)} = \mathbf{k}_{\text{i}}^{(s)} + m \mathbf{K} \quad \text{for } m = 0, \pm 1, \pm 2, \pm 3 \ldots ,
+\end{equation}
+where $\mathbf{k}_m^{(s)}$ and $\mathbf{k}_{\text{i}}^{(s)}$ are the vectors $\mathbf{k}_m$ and $\mathbf{k}_{\text{i}}$ projected onto the grating substrate, which is taken to be a flat surface in this context. %trying to keep this general to apply to both CAT gratings and (flat) reflection gratings 
+Propagating orders correspond to values of $m$ for which $|\mathbf{k}_m^{(s)}| < |\mathbf{k}_\text{i}|$ such that the vector component of $\mathbf{k}_m$ normal to the grating substrate is mathematically real. 
+%In-plane and off-plane diffraction are described by scenarios where $\mathbf{k}_\text{i}$, $\mathbf{k}_m$ and $\mathbf{K}$ are
+
+Diffraction of short wavelengths, $\lambda$, usually requires small grating periods, $p$. 
+This can be gleaned by considering how the relation given by \cref{eq:vector_grat} yields the \emph{generalized grating equation} when spherical coordinates are assigned to the wave-vector components for the case of a planar wavefront and uniform, parallel grooves on a flat grating. 
+Taking $\mathbf{\hat{x}}$ to be the grating dispersion direction with $\mathbf{K} = (2 \pi / p) \mathbf{\hat{x}}$ as the uniform grating vector and $\mathbf{\hat{y}}$ as the grating normal, \cref{eq:vector_grat} reduces to
+\begin{subequations}
+\begin{align}
+        \mathbf{k}_m \cdot \mathbf{\hat{x}} &= \mathbf{k}_{\text{i}} \cdot \mathbf{\hat{x}} \pm m K \quad \text{for } m = 0, \pm 1, \pm 2, \pm 3 \ldots \label{eq:gen_diffract1} \\
+        \mathbf{k}_m \cdot \mathbf{\hat{z}} &= \mathbf{k}_{\text{i}} \cdot \mathbf{\hat{z}} \label{eq:gen_diffract2}  ,
+\end{align}
+\end{subequations}
+where \cref{eq:gen_diffract1} describes diffraction in the $x$-direction and \cref{eq:gen_diffract2} describes either straight-through transmission (for a transmission grating) or specular reflection (for a reflection grating) in the $z$-direction. 
+Using the following angle notation for incident and diffracted wave vectors with $k \equiv 2 \pi / \lambda = |\mathbf{k}_m|=|\mathbf{k}_\text{i}|$:
+\begin{align}
+    \begin{split}
+        \mathbf{k}_\text{i} &= k \left[ -\sin \left( \theta \right) \sin \left( \gamma \right) \mathbf{\hat{x}} -\cos \left( \theta \right) \sin \left( \gamma \right) \mathbf{\hat{y}} - \cos \left( \gamma \right) \mathbf{\hat{z}}  \right] \\
+        \mathbf{k}_m &= k \left[ \mp \sin \left( \beta_m \right) \sin \left( \phi_m \right) \mathbf{\hat{x}} \mp \cos \left( \beta_m \right) \sin \left( \phi_m \right) \mathbf{\hat{y}} - \cos \left( \phi_m \right) \mathbf{\hat{z}} \right] ,
+    \end{split}
+\end{align}
+\cref{eq:gen_diffract2} leads to $\phi_m = \gamma$ for propagating orders and a generalized grating equation from \cref{eq:gen_diffract1} describing conical diffraction given by 
+\begin{equation}
+    \sin \left( \theta \right) \mp \sin \left( \beta_m \right) = \frac{m \lambda}{p \sin \left( \gamma \right)} \quad \text{for } m = 0, \pm 1, \pm 2, \pm 3 \ldots ,
+\end{equation}
+where $-$ is adopted for transmitted orders while $+$ is adopted for reflected orders. 
+With the effective wavelength for diffraction being $\lambda \csc \left( \gamma \right)$, the targeted value for $p$ depends on the grating geometry employed. 

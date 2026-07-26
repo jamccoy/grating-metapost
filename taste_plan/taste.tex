@@ -1,0 +1,67 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[margin=0.75in]{geometry}
+\title{Grayscale EBL}
+\author{Jake McCoy}
+\begin{document}
+%\maketitle
+
+\section{Groove shape considerations}
+We are interested in fabricating a blazed grating with groove period $d$ and blaze angle $\delta$.  
+These grooves are comprosised of structures created in resist 
+that appear as a trapezoid when viewed edge-on (Fig.~\ref{fig:nominal_grooves}).
+\begin{figure}
+\centering
+\includegraphics{taste1.mps}
+\caption{Nominal cross section of blazed grating grooves (arbitrary scale)}\label{fig:nominal_grooves}
+\end{figure}
+In general the trapezoid is acute and not isosceles (asymmetric), 
+where lateral sides have slopes $s_{\delta} = \tan(\delta)$ and $s_{\epsilon} = -\tan(\epsilon)$. 
+The width of each trapezoid top is $w_{top}$ and the space between the end of one trapezoid to the start of another is $w_{space}$.
+The nominal groove period of a grating comprised of such grooves is given by
+\begin{equation}
+d = h_0 \cot(\delta) + w_{top} + h_0 \cot(\epsilon) + w_{space} . \label{eq:d}
+\end{equation}
+
+Radiation is incident on the facet with slope $s_{\delta}$ so that $\delta$ is the blaze angle.
+Diffraction efficiency is maximized for a blazed grating in Littrow configuration, 
+where the projection of the incident radition is orthogonal to the blazed facet. 
+In this configuration, a horizontal distance $w_{shadow}$ is shadowed by the groove facet, given by 
+\begin{equation}
+w_{shadow} = h_0 \cot(\epsilon_0) = h_0 \tan(\delta) ,
+\end{equation}
+where $\epsilon_0 = 90^{\circ} - \delta$. 
+This distance serves as a metric for design considerations on $\epsilon$ and $w_{space}$.
+Ideally, $\epsilon > \epsilon_0$ so that the facet with slope $s_{\epsilon}$ is shadowed. 
+If this is the case, the optimum value for $w_{space}$ is 
+\begin{equation}
+w_{space}^{opt} \left( \epsilon > \epsilon_0 \right) = h_0 \left( \cot (\epsilon_0) - \cot(\epsilon) \right)
+\end{equation}
+For $w_{space} > w_{space}^{opt}$, a flat portion of the substrate will be illuminated, 
+leading to a decrease in the grating's blaze response. 
+Similarly, if $w_{top} neq 0$ a flat portion of each group will be ilmmunated, also leading to a weakened blaze response. 
+Conversely, for $w_{space} < w_{space}^{opt}$ a portion of each blazed facet will be shadowed...
+
+%In this spirit, ideally $w_{top} \approx 0$ for the same reason regardless of $\delta$ and $\epsilon$. 
+%For such an ideal sawtooth grating with $\epsilon > \epsilon_0$, equation~\ref{eq:d} becomes 
+%\begin{equation}
+%d^{ideal} = h_0 \left( \cot(\delta) + \cot(\epsilon_0) \right) = h_0 \csc(\delta) \sec(\delta)
+%\end{equation}
+
+\section{Example: etched Si replica}
+
+\newpage
+\begin{figure}[h]
+\centering
+\includegraphics{taste2.mps}
+%\caption{}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics{taste3.mps}
+%\caption{}
+\end{figure}
+
+\end{document}
