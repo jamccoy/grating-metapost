@@ -15,8 +15,8 @@ package.
 |---|---|
 | `gratings/` | The main set — diffraction geometry, grating fabrication process diagrams, and efficiency curves. Most actively maintained; `diffraction_arc.mp` alone has 66 sub-figures and is still being iterated on. |
 | `uv_echelle/` | UV echelle spectrograph figure (`UV.mp`) + its LaTeX driver. |
-| `grating_yaw/` | Grating yaw/pitch/alpha angle geometry (`yaw.mp`), a precursor to `diffraction_arc.mp`. |
-| `taste_plan/` | Grating groove profile figure (`taste.mp`), the oldest figure here (2016). |
+| `grating_angle_geometry/` | Incidence/diffraction/pitch/yaw angle geometry for conical diffraction (`yaw.mp`), a precursor to `diffraction_arc.mp`. |
+| `grayscale_ebl_grooves/` | Groove-shape and blaze-angle planning for a grayscale e-beam-lithography process (`taste.mp`), the oldest figure here (2016). |
 | `archive/superseded/` | Earlier revisions of figures that were later redone — kept for reference, not maintained. |
 | `archive/scratch/` | Tutorial/test/experimental `.mp` files and a couple of accidental saves — not real figures, kept in case anything in them is useful later. |
 
