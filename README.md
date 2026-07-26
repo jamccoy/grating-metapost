@@ -38,3 +38,8 @@ This produces one `.mps` (EPS) file per `beginfig(...)...endfig` block, named
 this repo (see `.gitignore`) — regenerate it as needed. The driver `.tex`
 files can then be compiled with `pdflatex`/`latex` to see the figures in
 context.
+
+## License
+
+Licensed under [CC BY 4.0](LICENSE) — reuse and adaptation are welcome,
+with attribution to Jake McCoy.
